@@ -178,11 +178,12 @@ address { font-style: normal; }
   background: var(--green-900);
 }
 .hero__media { position: absolute; inset: 0; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.85) contrast(1.05); }
 .hero__media::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(100deg, rgba(13, 38, 30, .94) 0%, rgba(13, 38, 30, .78) 38%, rgba(13, 38, 30, .35) 70%, rgba(13, 38, 30, .55) 100%);
+    linear-gradient(100deg, rgba(11, 34, 26, .96) 0%, rgba(11, 34, 26, .86) 38%, rgba(11, 34, 26, .55) 68%, rgba(11, 34, 26, .7) 100%),
+    linear-gradient(160deg, rgba(26, 80, 61, .3) 0%, rgba(20, 55, 45, .16) 100%);
 }
 .hero__inner { position: relative; z-index: 2; padding: clamp(72px, 12vh, 130px) 0; }
 .hero__content { max-width: 640px; }

@@ -7,3 +7,5 @@ Thumbs.db
 # Bağımlılıklar / derleme çıktısı (ileride)
 node_modules/
 dist/
+
+.vercel

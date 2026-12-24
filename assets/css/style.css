@@ -262,12 +262,12 @@ address { font-style: normal; }
 .about-band__media { position: relative; }
 .about-band__media img { width: 100%; height: auto; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
 .about-band__badge {
-  position: absolute; bottom: -22px; right: -14px;
+  position: absolute; bottom: -16px; right: -12px;
   background: var(--red-600); color: #fff; border-radius: var(--radius);
-  padding: 16px 20px; box-shadow: var(--shadow-lg); text-align: center;
+  padding: 10px 14px; box-shadow: var(--shadow-lg); text-align: center;
 }
-.about-band__badge .num { font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; line-height: 1; }
-.about-band__badge .lbl { font-size: .72rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .9; }
+.about-band__badge .num { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; line-height: 1; }
+.about-band__badge .lbl { font-size: .6rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .9; }
 .about-band .lead { margin: 14px 0 22px; }
 .about-band__points { display: grid; gap: 12px; margin-bottom: 26px; }
 .about-band__point { display: flex; gap: 12px; align-items: flex-start; }
